@@ -1,49 +1,74 @@
-# Hi there, I'm Adrian! 👋
+<table>
+<tr>
+<td valign="top" width="50%">
 
-## 🚀 About Me
-I am a Software Engineering student bridging the gap between rigorous engineering logic and scalable backend development. Currently pursuing my Bachelor's Degree in **Mechatronics and Robotics** at UPB, I approach software with an engineer's mindset—prioritizing efficiency, system stability, and clean architecture.
+# Hi, I'm Adrian 👋
 
-* 🛠️ Specializing in the **Java/Spring ecosystem** and event-driven architectures.
-* 🤖 Passionate about optimizing development speed using **AI-Assisted workflows**.
-* 📈 Experienced in handling high-volume data and orchestrating distributed microservices.
+**Java Developer** at Renault Group and a **Mechatronics & Robotics** student at UPB (2025–2029).
+I focus on **backend and cloud engineering**: Java/Spring Boot, distributed systems, Google Cloud and AWS.
 
----
+📍 Bucharest, Romania
+🗣️ Romanian (native), English (C1)
+🔗 [LinkedIn](https://linkedin.com/in/popescu-adrian-iulian)
 
-## 🛠️ Tech Stack
+</td>
+<td valign="top" width="50%">
 
-### Backend & Core
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
-</p>
+<img src="github_wrapped_PopescuAdrianIulian_2026_wide.png" alt="My 2026 on GitHub: 552 contributions" width="100%">
 
-### Architecture, DevOps & Cloud
-<p align="left">
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" alt="Kafka" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-</p>
-
-### Databases & Search Engines
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-</p>
-
-### Frontend & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📌 Featured Projects
-*(Check out my repositories below for full documentation and code)*
+## 💼 What I do
 
-* 🎬 **HLS Video Streaming Platform** – Distributed system with 4 microservices utilizing Spring Boot, Kafka, and AWS S3.
-* 🔍 **Listings API** – High-performance search engine indexing over 1,000,000 records using MySQL and Elasticsearch.
-* 🎟️ **Ticketing Microservice** – Event-driven system secured with Keycloak and resilient through Fault Tolerance patterns.
+On the Renault project I work with **Java 25, Spring Boot, PostgreSQL, Docker, Kubernetes, Angular and GitLab CI/CD**:
+
+- Build **Spring Boot (Java 25)** services for an enterprise platform that reports software usage across Renault Group entities.
+- Develop **Spring Batch ETL** pipelines that normalise millions of raw records into a PostgreSQL reporting model.
+- Containerise with **Docker**, run on **Kubernetes** and ship through **GitLab CI/CD** from merge request to production.
+- Work on the **Angular** front end, behind **Apigee** gateways with **Okta SSO** on Google Cloud.
+- Work in a distributed Agile team with code review and release discipline.
+
+## 🛠️ Tech stack
+
+| Category | Technologies |
+|---|---|
+| Languages | Java (25), Python, SQL, TypeScript |
+| Backend | Spring Boot, Spring Data JPA / Hibernate, Spring Batch, REST APIs |
+| Frontend | Angular |
+| Data & messaging | PostgreSQL, MySQL, Elasticsearch, Redis, Apache Kafka |
+| Cloud & DevOps | Google Cloud (Cloud Run, Vertex AI), AWS (S3), Docker, Kubernetes, Terraform, Git, GitHub Actions, GitLab CI/CD |
+
+## 🚀 Personal projects
+
+### 🌐 [admitere-mai.ro](https://admitere-mai.ro)
+Quiz platform for Romanian MAI school admissions exams, with **100+ registered users**.
+
+### 🔍 [API Breaking-Change Assistant](https://github.com/PopescuAdrianIulian/REPO-NAME)
+`Python · Vertex AI · Cloud Run · Terraform · Docker · GitHub Actions`
+Google Cloud Run service that diffs two OpenAPI specs and flags breaking changes before release. A deterministic rule engine makes the decisions; Gemini only explains the verdicts. The whole stack is provisioned with Terraform.
+
+### 🎬 [HLS Video Streaming Platform](https://github.com/PopescuAdrianIulian/REPO-NAME)
+`Java · Spring Boot · Kafka · AWS S3 · Redis · FFmpeg`
+Four microservices connected through Kafka for asynchronous encoding into 5 adaptive HLS renditions (1080p–360p) stored in S3. Delivery is secured with presigned URLs, and stream metadata is cached in Redis.
+
+### ⚡ [Listings API – Search Engine](https://github.com/PopescuAdrianIulian/REPO-NAME)
+`Spring Boot · MySQL · Elasticsearch · Redis`
+Hybrid MySQL + Elasticsearch architecture over 1M+ listings, with event-driven index sync and server-side map clustering. Cut query latency by roughly 80%.
+
+## 🏆 Certifications
+
+| Certification | Issuer | Verify |
+|---|---|---|
+| AWS Certified Solutions Architect – Associate (SAA-C03) | AWS | [Credly](https://www.credly.com/badges/0b1a149c-5b35-4176-aacd-28db2c39cdf9/linked_in_profile) |
+| Microsoft Certified: Azure Developer Associate (AZ-204) | Microsoft | [Microsoft Learn](https://learn.microsoft.com/en-gb/users/popescuadrianiulian-9844/credentials/ddc555c5fb081aa) |
+| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft | [Microsoft Learn](https://learn.microsoft.com/en-gb/users/popescuadrianiulian-9844/credentials/ddc555c5fb081aa) |
+
+## 🎓 Education
+
+- **University Politehnica of Bucharest**: B.Eng. Mechatronics and Robotics (2025–2029)
+- **Google Cloud & Agentic AI Summer School**: Google Romania & UPB (Aug 2026)
+- **Software Development Academy**: Java From Scratch, 200 hours (2024–2025)
