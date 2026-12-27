@@ -40,9 +40,13 @@ On the Renault project I work with **Java 25, Spring Boot, PostgreSQL, Docker, K
 | Backend | Spring Boot, Spring Data JPA / Hibernate, Spring Batch, REST APIs |
 | Frontend | Angular |
 | Data & messaging | PostgreSQL, MySQL, Elasticsearch, Redis, Apache Kafka |
-| Cloud & DevOps | Google Cloud (Cloud Run, Vertex AI), AWS (S3), Docker, Kubernetes, Terraform, Git, GitHub Actions, GitLab CI/CD |
+| Cloud & DevOps | Google Cloud (Cloud Run, Vertex AI), AWS (S3, Lambda, Step Functions, CloudWatch), Docker, Kubernetes, Terraform, Git, GitHub Actions, GitLab CI/CD |
 
 ## 🚀 Personal projects
+
+### 🤖 [AI SRE Agent](https://github.com/PopescuAdrianIulian/AI-SRE-Agent)
+`AWS · Terraform · Step Functions · Lambda · Python · LLM · GitHub Actions`
+Self-healing AWS platform. CloudWatch alarms start a Step Functions workflow, and an LLM agent picks the repair from a fixed list, with rule-based fallback and email approval. In testing, all 5 injected faults, including a simulated zone failure, recovered without human help.
 
 ### 🌐 [admitere-mai.ro](https://admitere-mai.ro)
 Quiz platform for Romanian MAI school admissions exams, with **100+ registered users**.
