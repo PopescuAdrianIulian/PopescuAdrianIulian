@@ -51,15 +51,15 @@ Self-healing AWS platform. CloudWatch alarms start a Step Functions workflow, an
 ### 🌐 [admitere-mai.ro](https://admitere-mai.ro)
 Quiz platform for Romanian MAI school admissions exams, with **100+ registered users**.
 
-### 🔍 [API Breaking-Change Assistant](https://github.com/PopescuAdrianIulian/REPO-NAME)
+### 🔍 [API Breaking-Change Assistant](https://github.com/PopescuAdrianIulian/apidiff)
 `Python · Vertex AI · Cloud Run · Terraform · Docker · GitHub Actions`
 Google Cloud Run service that diffs two OpenAPI specs and flags breaking changes before release. A deterministic rule engine makes the decisions; Gemini only explains the verdicts. The whole stack is provisioned with Terraform.
 
-### 🎬 [HLS Video Streaming Platform](https://github.com/PopescuAdrianIulian/REPO-NAME)
+### 🎬 [HLS Video Streaming Platform](https://github.com/PopescuAdrianIulian/netflixService)
 `Java · Spring Boot · Kafka · AWS S3 · Redis · FFmpeg`
 Four microservices connected through Kafka for asynchronous encoding into 5 adaptive HLS renditions (1080p–360p) stored in S3. Delivery is secured with presigned URLs, and stream metadata is cached in Redis.
 
-### ⚡ [Listings API – Search Engine](https://github.com/PopescuAdrianIulian/REPO-NAME)
+### ⚡ [Listings API – Search Engine](https://github.com/PopescuAdrianIulian/listings-api-challenge)
 `Spring Boot · MySQL · Elasticsearch · Redis`
 Hybrid MySQL + Elasticsearch architecture over 1M+ listings, with event-driven index sync and server-side map clustering. Cut query latency by roughly 80%.
 
